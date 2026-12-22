@@ -4,7 +4,7 @@
 
 **Live: [avlaptops.vercel.app](https://avlaptops.vercel.app)**
 
-Morocco's largest online marketplace lists about 24,000 laptops, in ads written as free text in French, Arabic and Darija, with no structured specs, thousands of reposts, and prices that range from honest to absurd. Finding a good laptop there means reading hundreds of ads.
+Morocco's largest online marketplace carries more than 20,000 laptop ads, written as free text in French, Arabic and Darija, with no structured specs, thousands of reposts, and prices that range from honest to absurd. Finding a good laptop there means reading hundreds of ads.
 
 This project turns those ads into a clean, queryable market:
 
@@ -136,7 +136,7 @@ cd frontend && npm test
 ```
 
 - **Pipeline:** 58 tests. Database tests run against a real PostgreSQL, each in its own throwaway schema. The marketplace and the LLM are replaced by fakes, so no network or API key is needed.
-- **Web app:** 27 unit tests covering filter sanitizing, query building, request validation and rate limits.
+- **Web app:** 31 unit tests covering filter sanitizing, query building, request validation and rate limits.
 - **CI** ([`ci.yml`](.github/workflows/ci.yml)) runs both on every push, plus lint, type-check, a production build, and a smoke test that starts the whole Docker Compose stack and checks the dashboard serves listings.
 
 ## Repository layout
@@ -200,4 +200,4 @@ This is an independent project. It is not affiliated with, endorsed by or sponso
 
 ## Contact
 
-Mohamed Hajji, engineering student at EMINES, UM6P. [LinkedIn](https://www.linkedin.com/in/mohamed-hajji-301330282) · Mohamed.hajji@emines.um6p.ma
+Mohamed Hajji, engineering student at EMINES, UM6P. [LinkedIn](https://www.linkedin.com/in/meddhajji/) · Mohamed.hajji@emines.um6p.ma
